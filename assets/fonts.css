@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+/* Theme variables - minimal set */
+:root[data-theme='light'] {
+  --bg: #ffffff;
+  --bg-alt: #f7f9fc;
+  --fg: #222;
+  --fg-muted: #666;
+  --border: #dcdfe6;
+  --primary: #3b82f6;
+  --primary-light: #e8f1ff;
+}
+
+:root[data-theme='dark'] {
+  --bg: #1a1a1a;
+  --bg-alt: #2d2d2d;
+  --fg: #f0f0f0;
+  --fg-muted: #b0b0b0;
+  --border: #404040;
+  --primary: #5b8def;
+  --primary-light: #2c4a7a;
+}
+
+* {
+  font-family: 'Roboto', sans-serif;
+  color: var(--fg);
+}
+
+html, body {
+  background: var(--bg);
+}
+
